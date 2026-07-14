@@ -1,0 +1,5042 @@
+[
+  {
+    "id": "ex-0072",
+    "prompt": "Convert this contract clause to uppercase.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0207",
+    "prompt": "Given the API changelog, answer: what date was it sent?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0229",
+    "prompt": "Extract the shipping address from the user feedback survey.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0292",
+    "prompt": "Given this contract clause, what price is quoted?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0188",
+    "prompt": "List the email addresses found in this job posting, nothing else.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0439",
+    "prompt": "Classify the sentiment of the churn analysis and give a one-line justification.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0216",
+    "prompt": "Given this resume, answer: what date was it sent?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0521",
+    "prompt": "Classify the Q3 sales report by department: sales, support, engineering, or legal.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0142",
+    "prompt": "Rewrite our onboarding email in title case.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0128",
+    "prompt": "Extract all product names mentioned in this job posting.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0122",
+    "prompt": "Extract all product names mentioned in our onboarding email.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0364",
+    "prompt": "Summarize the key points of this product review as a bulleted list.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0104",
+    "prompt": "Given this product review, what is the customer's name?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0548",
+    "prompt": "Provide a one-paragraph executive summary of this job posting.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0256",
+    "prompt": "What is the invoice number in this resume?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0530",
+    "prompt": "Classify our refund policy by department: sales, support, engineering, or legal.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0123",
+    "prompt": "Extract all product names mentioned in the customer support transcript.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0403",
+    "prompt": "Provide a structured summary of the customer support transcript with fields: summary, category, urgency.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0793",
+    "prompt": "First summarize the marketing copy, then critique the summary for bias, then produce an improved, balanced version.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0447",
+    "prompt": "Summarize the API changelog for a non-technical audience in under 100 words.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0781",
+    "prompt": "First summarize the Q3 sales report, then critique the summary for bias, then produce an improved, balanced version.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0686",
+    "prompt": "Evaluate our pricing page for potential legal risk and explain your reasoning step by step.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0492",
+    "prompt": "Given this contract clause, tag it with all applicable categories from a fixed list of 5 tags.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0795",
+    "prompt": "First summarize the incident report, then critique the summary for bias, then produce an improved, balanced version.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0820",
+    "prompt": "Given this customer email, weigh the pros and cons of escalating versus de-escalating the situation, and justify a recommendation given ambiguous information.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0809",
+    "prompt": "Given the user feedback survey, weigh the pros and cons of escalating versus de-escalating the situation, and justify a recommendation given ambiguous information.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0331",
+    "prompt": "Classify the bug report as positive, negative, or neutral in tone.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0531",
+    "prompt": "Classify the bug report by department: sales, support, engineering, or legal.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0275",
+    "prompt": "Format the incident report as a CSV with two columns: field, value.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0008",
+    "prompt": "Extract the email address and phone number from this job posting.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0265",
+    "prompt": "Format the meeting notes as a CSV with two columns: field, value.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0363",
+    "prompt": "Summarize the key points of the customer support transcript as a bulleted list.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0397",
+    "prompt": "Given the release notes, identify the main complaint and the requested resolution.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0658",
+    "prompt": "Compare our privacy policy against industry best practices and critique where it falls short.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0669",
+    "prompt": "Brainstorm five creative marketing angles based on the user feedback survey.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0366",
+    "prompt": "Summarize the key points of our pricing page as a bulleted list.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0775",
+    "prompt": "Compose a nuanced apology email based on the incident report that acknowledges fault without admitting legal liability.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0751",
+    "prompt": "Given the bug report, evaluate whether the tone is appropriate for the audience and explain your judgment, considering at least two alternative interpretations.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0187",
+    "prompt": "List the email addresses found in the API changelog, nothing else.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0563",
+    "prompt": "Given the customer support transcript, extract the structured fields: issue, sentiment, priority, next_step.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0002",
+    "prompt": "Extract the email address and phone number from our onboarding email.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0138",
+    "prompt": "Extract all product names mentioned in our privacy policy.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0401",
+    "prompt": "Provide a structured summary of the Q3 sales report with fields: summary, category, urgency.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0305",
+    "prompt": "Summarize the meeting notes in 2-3 sentences.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0353",
+    "prompt": "Categorize the marketing copy into one of: billing, technical, account, general.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0049",
+    "prompt": "What is the total amount mentioned in the user feedback survey?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0692",
+    "prompt": "Evaluate this contract clause for potential legal risk and explain your reasoning step by step.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0620",
+    "prompt": "Write a short story inspired by the themes in this customer email.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0276",
+    "prompt": "Format this resume as a CSV with two columns: field, value.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0006",
+    "prompt": "Extract the email address and phone number from our pricing page.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0178",
+    "prompt": "What is the ticket number in our privacy policy?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0210",
+    "prompt": "Given our refund policy, answer: what date was it sent?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0151",
+    "prompt": "Rewrite the bug report in title case.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0133",
+    "prompt": "Extract all product names mentioned in the marketing copy.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0693",
+    "prompt": "Evaluate the marketing copy for potential legal risk and explain your reasoning step by step.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0369",
+    "prompt": "Summarize the key points of the user feedback survey as a bulleted list.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0742",
+    "prompt": "Given our onboarding email, evaluate whether the tone is appropriate for the audience and explain your judgment, considering at least two alternative interpretations.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0800",
+    "prompt": "First summarize this customer email, then critique the summary for bias, then produce an improved, balanced version.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0340",
+    "prompt": "Classify this customer email as positive, negative, or neutral in tone.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0819",
+    "prompt": "Given the churn analysis, weigh the pros and cons of escalating versus de-escalating the situation, and justify a recommendation given ambiguous information.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0641",
+    "prompt": "Compare the Q3 sales report against industry best practices and critique where it falls short.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0201",
+    "prompt": "Given the Q3 sales report, answer: what date was it sent?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0512",
+    "prompt": "Summarize this contract clause and flag whether it requires urgent follow-up.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0634",
+    "prompt": "Given our shipping policy, first identify the underlying root cause, then propose three possible fixes, and finally recommend the best one with reasoning.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0584",
+    "prompt": "Analyze this product review and explain the trade-offs between two possible responses, then recommend one.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0064",
+    "prompt": "Convert this product review to uppercase.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0077",
+    "prompt": "Convert the release notes to uppercase.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0738",
+    "prompt": "Analyze our privacy policy for internal inconsistencies, then draft a revised version that resolves them.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0685",
+    "prompt": "Evaluate the meeting notes for potential legal risk and explain your reasoning step by step.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0497",
+    "prompt": "Given the release notes, tag it with all applicable categories from a fixed list of 5 tags.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0462",
+    "prompt": "Break down our onboarding email into its component sections and summarize each in one sentence.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0570",
+    "prompt": "Given our refund policy, extract the structured fields: issue, sentiment, priority, next_step.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0527",
+    "prompt": "Classify the API changelog by department: sales, support, engineering, or legal.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0293",
+    "prompt": "Given the marketing copy, what price is quoted?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0423",
+    "prompt": "Classify the sentiment of the customer support transcript and give a one-line justification.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0763",
+    "prompt": "Compose a nuanced apology email based on the customer support transcript that acknowledges fault without admitting legal liability.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0457",
+    "prompt": "Summarize the release notes for a non-technical audience in under 100 words.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0281",
+    "prompt": "Given the Q3 sales report, what price is quoted?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0679",
+    "prompt": "Brainstorm five creative marketing angles based on the churn analysis.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0268",
+    "prompt": "Format this job posting as a CSV with two columns: field, value.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0379",
+    "prompt": "Summarize the key points of the churn analysis as a bulleted list.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0682",
+    "prompt": "Evaluate our onboarding email for potential legal risk and explain your reasoning step by step.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0028",
+    "prompt": "Reformat this job posting into a bulleted list.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0205",
+    "prompt": "Given the meeting notes, answer: what date was it sent?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0597",
+    "prompt": "Analyze the release notes and explain the trade-offs between two possible responses, then recommend one.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0750",
+    "prompt": "Given our refund policy, evaluate whether the tone is appropriate for the audience and explain your judgment, considering at least two alternative interpretations.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0001",
+    "prompt": "Extract the email address and phone number from the Q3 sales report.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0498",
+    "prompt": "Given our privacy policy, tag it with all applicable categories from a fixed list of 5 tags.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0656",
+    "prompt": "Compare this resume against industry best practices and critique where it falls short.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0192",
+    "prompt": "List the email addresses found in this contract clause, nothing else.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0810",
+    "prompt": "Given our refund policy, weigh the pros and cons of escalating versus de-escalating the situation, and justify a recommendation given ambiguous information.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0626",
+    "prompt": "Given our pricing page, first identify the underlying root cause, then propose three possible fixes, and finally recommend the best one with reasoning.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0198",
+    "prompt": "List the email addresses found in our privacy policy, nothing else.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0640",
+    "prompt": "Given this customer email, first identify the underlying root cause, then propose three possible fixes, and finally recommend the best one with reasoning.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0472",
+    "prompt": "Break down this contract clause into its component sections and summarize each in one sentence.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0018",
+    "prompt": "Extract the email address and phone number from our privacy policy.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0399",
+    "prompt": "Given the churn analysis, identify the main complaint and the requested resolution.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0345",
+    "prompt": "Categorize the meeting notes into one of: billing, technical, account, general.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0084",
+    "prompt": "Pull out all the dates mentioned in this product review.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0092",
+    "prompt": "Pull out all the dates mentioned in this contract clause.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0013",
+    "prompt": "Extract the email address and phone number from the marketing copy.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0532",
+    "prompt": "Classify this contract clause by department: sales, support, engineering, or legal.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0617",
+    "prompt": "Write a short story inspired by the themes in the release notes.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0396",
+    "prompt": "Given this resume, identify the main complaint and the requested resolution.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0196",
+    "prompt": "List the email addresses found in this resume, nothing else.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0511",
+    "prompt": "Summarize the bug report and flag whether it requires urgent follow-up.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0228",
+    "prompt": "Extract the shipping address from this job posting.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0031",
+    "prompt": "Reformat the bug report into a bulleted list.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0803",
+    "prompt": "Given the customer support transcript, weigh the pros and cons of escalating versus de-escalating the situation, and justify a recommendation given ambiguous information.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0246",
+    "prompt": "What is the invoice number in our pricing page?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0735",
+    "prompt": "Analyze the incident report for internal inconsistencies, then draft a revised version that resolves them.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0007",
+    "prompt": "Extract the email address and phone number from the API changelog.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0493",
+    "prompt": "Given the marketing copy, tag it with all applicable categories from a fixed list of 5 tags.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0838",
+    "prompt": "Write a creative analogy that explains our privacy policy to a five-year-old, then explain why that analogy works pedagogically.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0566",
+    "prompt": "Given our pricing page, extract the structured fields: issue, sentiment, priority, next_step.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0173",
+    "prompt": "What is the ticket number in the marketing copy?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0756",
+    "prompt": "Given this resume, evaluate whether the tone is appropriate for the audience and explain your judgment, considering at least two alternative interpretations.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0785",
+    "prompt": "First summarize the meeting notes, then critique the summary for bias, then produce an improved, balanced version.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0300",
+    "prompt": "Given this customer email, what price is quoted?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0576",
+    "prompt": "Given this resume, extract the structured fields: issue, sentiment, priority, next_step.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0163",
+    "prompt": "What is the ticket number in the customer support transcript?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0484",
+    "prompt": "Given this product review, tag it with all applicable categories from a fixed list of 5 tags.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0107",
+    "prompt": "Given the API changelog, what is the customer's name?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0019",
+    "prompt": "Extract the email address and phone number from the churn analysis.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0665",
+    "prompt": "Brainstorm five creative marketing angles based on the meeting notes.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0475",
+    "prompt": "Break down the incident report into its component sections and summarize each in one sentence.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0790",
+    "prompt": "First summarize our refund policy, then critique the summary for bias, then produce an improved, balanced version.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0070",
+    "prompt": "Convert our refund policy to uppercase.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0404",
+    "prompt": "Provide a structured summary of this product review with fields: summary, category, urgency.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0212",
+    "prompt": "Given this contract clause, answer: what date was it sent?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0688",
+    "prompt": "Evaluate this job posting for potential legal risk and explain your reasoning step by step.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0267",
+    "prompt": "Format the API changelog as a CSV with two columns: field, value.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0501",
+    "prompt": "Summarize the Q3 sales report and flag whether it requires urgent follow-up.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0254",
+    "prompt": "What is the invoice number in our shipping policy?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0124",
+    "prompt": "Extract all product names mentioned in this product review.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0245",
+    "prompt": "What is the invoice number in the meeting notes?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0431",
+    "prompt": "Classify the sentiment of the bug report and give a one-line justification.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0184",
+    "prompt": "List the email addresses found in this product review, nothing else.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0611",
+    "prompt": "Write a short story inspired by the themes in the bug report.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0266",
+    "prompt": "Format our pricing page as a CSV with two columns: field, value.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0108",
+    "prompt": "Given this job posting, what is the customer's name?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0702",
+    "prompt": "Given our onboarding email, imagine you are the customer \u2014 write a response you'd want to receive, and explain why it addresses the emotional subtext, not just the literal request.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0608",
+    "prompt": "Write a short story inspired by the themes in this job posting.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0529",
+    "prompt": "Classify the user feedback survey by department: sales, support, engineering, or legal.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0389",
+    "prompt": "Given the user feedback survey, identify the main complaint and the requested resolution.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0650",
+    "prompt": "Compare our refund policy against industry best practices and critique where it falls short.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0164",
+    "prompt": "What is the ticket number in this product review?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0697",
+    "prompt": "Evaluate the release notes for potential legal risk and explain your reasoning step by step.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0095",
+    "prompt": "Pull out all the dates mentioned in the incident report.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0596",
+    "prompt": "Analyze this resume and explain the trade-offs between two possible responses, then recommend one.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0314",
+    "prompt": "Summarize our shipping policy in 2-3 sentences.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0191",
+    "prompt": "List the email addresses found in the bug report, nothing else.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0684",
+    "prompt": "Evaluate this product review for potential legal risk and explain your reasoning step by step.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0458",
+    "prompt": "Summarize our privacy policy for a non-technical audience in under 100 words.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0060",
+    "prompt": "What is the total amount mentioned in this customer email?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0522",
+    "prompt": "Classify our onboarding email by department: sales, support, engineering, or legal.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0535",
+    "prompt": "Classify the incident report by department: sales, support, engineering, or legal.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0523",
+    "prompt": "Classify the customer support transcript by department: sales, support, engineering, or legal.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0326",
+    "prompt": "Classify our pricing page as positive, negative, or neutral in tone.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0061",
+    "prompt": "Convert the Q3 sales report to uppercase.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0373",
+    "prompt": "Summarize the key points of the marketing copy as a bulleted list.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0106",
+    "prompt": "Given our pricing page, what is the customer's name?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0012",
+    "prompt": "Extract the email address and phone number from this contract clause.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0402",
+    "prompt": "Provide a structured summary of our onboarding email with fields: summary, category, urgency.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0043",
+    "prompt": "What is the total amount mentioned in the customer support transcript?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0427",
+    "prompt": "Classify the sentiment of the API changelog and give a one-line justification.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0202",
+    "prompt": "Given our onboarding email, answer: what date was it sent?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0413",
+    "prompt": "Provide a structured summary of the marketing copy with fields: summary, category, urgency.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0183",
+    "prompt": "List the email addresses found in the customer support transcript, nothing else.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0209",
+    "prompt": "Given the user feedback survey, answer: what date was it sent?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0753",
+    "prompt": "Given the marketing copy, evaluate whether the tone is appropriate for the audience and explain your judgment, considering at least two alternative interpretations.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0578",
+    "prompt": "Given our privacy policy, extract the structured fields: issue, sentiment, priority, next_step.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0464",
+    "prompt": "Break down this product review into its component sections and summarize each in one sentence.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0248",
+    "prompt": "What is the invoice number in this job posting?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0556",
+    "prompt": "Provide a one-paragraph executive summary of this resume.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0357",
+    "prompt": "Categorize the release notes into one of: billing, technical, account, general.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0200",
+    "prompt": "List the email addresses found in this customer email, nothing else.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0646",
+    "prompt": "Compare our pricing page against industry best practices and critique where it falls short.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0549",
+    "prompt": "Provide a one-paragraph executive summary of the user feedback survey.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0415",
+    "prompt": "Provide a structured summary of the incident report with fields: summary, category, urgency.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0467",
+    "prompt": "Break down the API changelog into its component sections and summarize each in one sentence.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0619",
+    "prompt": "Write a short story inspired by the themes in the churn analysis.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0279",
+    "prompt": "Format the churn analysis as a CSV with two columns: field, value.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0797",
+    "prompt": "First summarize the release notes, then critique the summary for bias, then produce an improved, balanced version.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0801",
+    "prompt": "Given the Q3 sales report, weigh the pros and cons of escalating versus de-escalating the situation, and justify a recommendation given ambiguous information.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0050",
+    "prompt": "What is the total amount mentioned in our refund policy?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0706",
+    "prompt": "Given our pricing page, imagine you are the customer \u2014 write a response you'd want to receive, and explain why it addresses the emotional subtext, not just the literal request.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0831",
+    "prompt": "Write a creative analogy that explains the bug report to a five-year-old, then explain why that analogy works pedagogically.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0664",
+    "prompt": "Brainstorm five creative marketing angles based on this product review.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0278",
+    "prompt": "Format our privacy policy as a CSV with two columns: field, value.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0733",
+    "prompt": "Analyze the marketing copy for internal inconsistencies, then draft a revised version that resolves them.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0194",
+    "prompt": "List the email addresses found in our shipping policy, nothing else.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0005",
+    "prompt": "Extract the email address and phone number from the meeting notes.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0507",
+    "prompt": "Summarize the API changelog and flag whether it requires urgent follow-up.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0722",
+    "prompt": "Analyze our onboarding email for internal inconsistencies, then draft a revised version that resolves them.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0440",
+    "prompt": "Classify the sentiment of this customer email and give a one-line justification.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0454",
+    "prompt": "Summarize our shipping policy for a non-technical audience in under 100 words.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0627",
+    "prompt": "Given the API changelog, first identify the underlying root cause, then propose three possible fixes, and finally recommend the best one with reasoning.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0388",
+    "prompt": "Given this job posting, identify the main complaint and the requested resolution.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0588",
+    "prompt": "Analyze this job posting and explain the trade-offs between two possible responses, then recommend one.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0723",
+    "prompt": "Analyze the customer support transcript for internal inconsistencies, then draft a revised version that resolves them.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0428",
+    "prompt": "Classify the sentiment of this job posting and give a one-line justification.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0316",
+    "prompt": "Summarize this resume in 2-3 sentences.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0172",
+    "prompt": "What is the ticket number in this contract clause?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0033",
+    "prompt": "Reformat the marketing copy into a bulleted list.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0600",
+    "prompt": "Analyze this customer email and explain the trade-offs between two possible responses, then recommend one.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0764",
+    "prompt": "Compose a nuanced apology email based on this product review that acknowledges fault without admitting legal liability.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0680",
+    "prompt": "Brainstorm five creative marketing angles based on this customer email.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0320",
+    "prompt": "Summarize this customer email in 2-3 sentences.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0760",
+    "prompt": "Given this customer email, evaluate whether the tone is appropriate for the audience and explain your judgment, considering at least two alternative interpretations.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0352",
+    "prompt": "Categorize this contract clause into one of: billing, technical, account, general.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0274",
+    "prompt": "Format our shipping policy as a CSV with two columns: field, value.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0362",
+    "prompt": "Summarize the key points of our onboarding email as a bulleted list.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0153",
+    "prompt": "Rewrite the marketing copy in title case.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0632",
+    "prompt": "Given this contract clause, first identify the underlying root cause, then propose three possible fixes, and finally recommend the best one with reasoning.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0813",
+    "prompt": "Given the marketing copy, weigh the pros and cons of escalating versus de-escalating the situation, and justify a recommendation given ambiguous information.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0630",
+    "prompt": "Given our refund policy, first identify the underlying root cause, then propose three possible fixes, and finally recommend the best one with reasoning.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0506",
+    "prompt": "Summarize our pricing page and flag whether it requires urgent follow-up.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0376",
+    "prompt": "Summarize the key points of this resume as a bulleted list.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0657",
+    "prompt": "Compare the release notes against industry best practices and critique where it falls short.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0572",
+    "prompt": "Given this contract clause, extract the structured fields: issue, sentiment, priority, next_step.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0748",
+    "prompt": "Given this job posting, evaluate whether the tone is appropriate for the audience and explain your judgment, considering at least two alternative interpretations.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0170",
+    "prompt": "What is the ticket number in our refund policy?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0796",
+    "prompt": "First summarize this resume, then critique the summary for bias, then produce an improved, balanced version.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0277",
+    "prompt": "Format the release notes as a CSV with two columns: field, value.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0351",
+    "prompt": "Categorize the bug report into one of: billing, technical, account, general.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0504",
+    "prompt": "Summarize this product review and flag whether it requires urgent follow-up.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0334",
+    "prompt": "Classify our shipping policy as positive, negative, or neutral in tone.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0671",
+    "prompt": "Brainstorm five creative marketing angles based on the bug report.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0696",
+    "prompt": "Evaluate this resume for potential legal risk and explain your reasoning step by step.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0219",
+    "prompt": "Given the churn analysis, answer: what date was it sent?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0410",
+    "prompt": "Provide a structured summary of our refund policy with fields: summary, category, urgency.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0661",
+    "prompt": "Brainstorm five creative marketing angles based on the Q3 sales report.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0252",
+    "prompt": "What is the invoice number in this contract clause?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0604",
+    "prompt": "Write a short story inspired by the themes in this product review.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0487",
+    "prompt": "Given the API changelog, tag it with all applicable categories from a fixed list of 5 tags.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0770",
+    "prompt": "Compose a nuanced apology email based on our refund policy that acknowledges fault without admitting legal liability.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0025",
+    "prompt": "Reformat the meeting notes into a bulleted list.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0085",
+    "prompt": "Pull out all the dates mentioned in the meeting notes.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0583",
+    "prompt": "Analyze the customer support transcript and explain the trade-offs between two possible responses, then recommend one.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0086",
+    "prompt": "Pull out all the dates mentioned in our pricing page.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0299",
+    "prompt": "Given the churn analysis, what price is quoted?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0298",
+    "prompt": "Given our privacy policy, what price is quoted?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0329",
+    "prompt": "Classify the user feedback survey as positive, negative, or neutral in tone.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0536",
+    "prompt": "Classify this resume by department: sales, support, engineering, or legal.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0154",
+    "prompt": "Rewrite our shipping policy in title case.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0327",
+    "prompt": "Classify the API changelog as positive, negative, or neutral in tone.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0324",
+    "prompt": "Classify this product review as positive, negative, or neutral in tone.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0199",
+    "prompt": "List the email addresses found in the churn analysis, nothing else.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0515",
+    "prompt": "Summarize the incident report and flag whether it requires urgent follow-up.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0318",
+    "prompt": "Summarize our privacy policy in 2-3 sentences.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0537",
+    "prompt": "Classify the release notes by department: sales, support, engineering, or legal.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0235",
+    "prompt": "Extract the shipping address from the incident report.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0542",
+    "prompt": "Provide a one-paragraph executive summary of our onboarding email.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0520",
+    "prompt": "Summarize this customer email and flag whether it requires urgent follow-up.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0082",
+    "prompt": "Pull out all the dates mentioned in our onboarding email.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0258",
+    "prompt": "What is the invoice number in our privacy policy?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0728",
+    "prompt": "Analyze this job posting for internal inconsistencies, then draft a revised version that resolves them.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0678",
+    "prompt": "Brainstorm five creative marketing angles based on our privacy policy.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0021",
+    "prompt": "Reformat the Q3 sales report into a bulleted list.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0564",
+    "prompt": "Given this product review, extract the structured fields: issue, sentiment, priority, next_step.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0259",
+    "prompt": "What is the invoice number in the churn analysis?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0421",
+    "prompt": "Classify the sentiment of the Q3 sales report and give a one-line justification.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0176",
+    "prompt": "What is the ticket number in this resume?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0313",
+    "prompt": "Summarize the marketing copy in 2-3 sentences.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0730",
+    "prompt": "Analyze our refund policy for internal inconsistencies, then draft a revised version that resolves them.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0562",
+    "prompt": "Given our onboarding email, extract the structured fields: issue, sentiment, priority, next_step.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0832",
+    "prompt": "Write a creative analogy that explains this contract clause to a five-year-old, then explain why that analogy works pedagogically.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0365",
+    "prompt": "Summarize the key points of the meeting notes as a bulleted list.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0585",
+    "prompt": "Analyze the meeting notes and explain the trade-offs between two possible responses, then recommend one.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0165",
+    "prompt": "What is the ticket number in the meeting notes?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0097",
+    "prompt": "Pull out all the dates mentioned in the release notes.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0231",
+    "prompt": "Extract the shipping address from the bug report.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0359",
+    "prompt": "Categorize the churn analysis into one of: billing, technical, account, general.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0481",
+    "prompt": "Given the Q3 sales report, tag it with all applicable categories from a fixed list of 5 tags.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0197",
+    "prompt": "List the email addresses found in the release notes, nothing else.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0774",
+    "prompt": "Compose a nuanced apology email based on our shipping policy that acknowledges fault without admitting legal liability.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0623",
+    "prompt": "Given the customer support transcript, first identify the underlying root cause, then propose three possible fixes, and finally recommend the best one with reasoning.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0323",
+    "prompt": "Classify the customer support transcript as positive, negative, or neutral in tone.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0812",
+    "prompt": "Given this contract clause, weigh the pros and cons of escalating versus de-escalating the situation, and justify a recommendation given ambiguous information.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0690",
+    "prompt": "Evaluate our refund policy for potential legal risk and explain your reasoning step by step.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0804",
+    "prompt": "Given this product review, weigh the pros and cons of escalating versus de-escalating the situation, and justify a recommendation given ambiguous information.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0020",
+    "prompt": "Extract the email address and phone number from this customer email.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0687",
+    "prompt": "Evaluate the API changelog for potential legal risk and explain your reasoning step by step.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0237",
+    "prompt": "Extract the shipping address from the release notes.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0349",
+    "prompt": "Categorize the user feedback survey into one of: billing, technical, account, general.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0038",
+    "prompt": "Reformat our privacy policy into a bulleted list.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0767",
+    "prompt": "Compose a nuanced apology email based on the API changelog that acknowledges fault without admitting legal liability.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0768",
+    "prompt": "Compose a nuanced apology email based on this job posting that acknowledges fault without admitting legal liability.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0524",
+    "prompt": "Classify this product review by department: sales, support, engineering, or legal.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0720",
+    "prompt": "Given this customer email, imagine you are the customer \u2014 write a response you'd want to receive, and explain why it addresses the emotional subtext, not just the literal request.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0156",
+    "prompt": "Rewrite this resume in title case.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0740",
+    "prompt": "Analyze this customer email for internal inconsistencies, then draft a revised version that resolves them.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0648",
+    "prompt": "Compare this job posting against industry best practices and critique where it falls short.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0712",
+    "prompt": "Given this contract clause, imagine you are the customer \u2014 write a response you'd want to receive, and explain why it addresses the emotional subtext, not just the literal request.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0226",
+    "prompt": "Extract the shipping address from our pricing page.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0689",
+    "prompt": "Evaluate the user feedback survey for potential legal risk and explain your reasoning step by step.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0766",
+    "prompt": "Compose a nuanced apology email based on our pricing page that acknowledges fault without admitting legal liability.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0166",
+    "prompt": "What is the ticket number in our pricing page?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0725",
+    "prompt": "Analyze the meeting notes for internal inconsistencies, then draft a revised version that resolves them.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0230",
+    "prompt": "Extract the shipping address from our refund policy.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0297",
+    "prompt": "Given the release notes, what price is quoted?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0289",
+    "prompt": "Given the user feedback survey, what price is quoted?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0827",
+    "prompt": "Write a creative analogy that explains the API changelog to a five-year-old, then explain why that analogy works pedagogically.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0253",
+    "prompt": "What is the invoice number in the marketing copy?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0091",
+    "prompt": "Pull out all the dates mentioned in the bug report.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0653",
+    "prompt": "Compare the marketing copy against industry best practices and critique where it falls short.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0079",
+    "prompt": "Convert the churn analysis to uppercase.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0089",
+    "prompt": "Pull out all the dates mentioned in the user feedback survey.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0540",
+    "prompt": "Classify this customer email by department: sales, support, engineering, or legal.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0132",
+    "prompt": "Extract all product names mentioned in this contract clause.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0075",
+    "prompt": "Convert the incident report to uppercase.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0053",
+    "prompt": "What is the total amount mentioned in the marketing copy?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0121",
+    "prompt": "Extract all product names mentioned in the Q3 sales report.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0593",
+    "prompt": "Analyze the marketing copy and explain the trade-offs between two possible responses, then recommend one.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0450",
+    "prompt": "Summarize our refund policy for a non-technical audience in under 100 words.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0582",
+    "prompt": "Analyze our onboarding email and explain the trade-offs between two possible responses, then recommend one.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0811",
+    "prompt": "Given the bug report, weigh the pros and cons of escalating versus de-escalating the situation, and justify a recommendation given ambiguous information.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0322",
+    "prompt": "Classify our onboarding email as positive, negative, or neutral in tone.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0759",
+    "prompt": "Given the churn analysis, evaluate whether the tone is appropriate for the audience and explain your judgment, considering at least two alternative interpretations.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0474",
+    "prompt": "Break down our shipping policy into its component sections and summarize each in one sentence.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0525",
+    "prompt": "Classify the meeting notes by department: sales, support, engineering, or legal.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0355",
+    "prompt": "Categorize the incident report into one of: billing, technical, account, general.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0087",
+    "prompt": "Pull out all the dates mentioned in the API changelog.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0807",
+    "prompt": "Given the API changelog, weigh the pros and cons of escalating versus de-escalating the situation, and justify a recommendation given ambiguous information.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0114",
+    "prompt": "Given our shipping policy, what is the customer's name?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0451",
+    "prompt": "Summarize the bug report for a non-technical audience in under 100 words.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0713",
+    "prompt": "Given the marketing copy, imagine you are the customer \u2014 write a response you'd want to receive, and explain why it addresses the emotional subtext, not just the literal request.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0386",
+    "prompt": "Given our pricing page, identify the main complaint and the requested resolution.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0715",
+    "prompt": "Given the incident report, imagine you are the customer \u2014 write a response you'd want to receive, and explain why it addresses the emotional subtext, not just the literal request.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0741",
+    "prompt": "Given the Q3 sales report, evaluate whether the tone is appropriate for the audience and explain your judgment, considering at least two alternative interpretations.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0517",
+    "prompt": "Summarize the release notes and flag whether it requires urgent follow-up.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0545",
+    "prompt": "Provide a one-paragraph executive summary of the meeting notes.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0444",
+    "prompt": "Summarize this product review for a non-technical audience in under 100 words.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0125",
+    "prompt": "Extract all product names mentioned in the meeting notes.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0055",
+    "prompt": "What is the total amount mentioned in the incident report?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0358",
+    "prompt": "Categorize our privacy policy into one of: billing, technical, account, general.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0046",
+    "prompt": "What is the total amount mentioned in our pricing page?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0186",
+    "prompt": "List the email addresses found in our pricing page, nothing else.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0459",
+    "prompt": "Summarize the churn analysis for a non-technical audience in under 100 words.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0416",
+    "prompt": "Provide a structured summary of this resume with fields: summary, category, urgency.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0519",
+    "prompt": "Summarize the churn analysis and flag whether it requires urgent follow-up.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0573",
+    "prompt": "Given the marketing copy, extract the structured fields: issue, sentiment, priority, next_step.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0011",
+    "prompt": "Extract the email address and phone number from the bug report.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0350",
+    "prompt": "Categorize our refund policy into one of: billing, technical, account, general.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0400",
+    "prompt": "Given this customer email, identify the main complaint and the requested resolution.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0624",
+    "prompt": "Given this product review, first identify the underlying root cause, then propose three possible fixes, and finally recommend the best one with reasoning.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0214",
+    "prompt": "Given our shipping policy, answer: what date was it sent?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0328",
+    "prompt": "Classify this job posting as positive, negative, or neutral in tone.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0208",
+    "prompt": "Given this job posting, answer: what date was it sent?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0659",
+    "prompt": "Compare the churn analysis against industry best practices and critique where it falls short.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0777",
+    "prompt": "Compose a nuanced apology email based on the release notes that acknowledges fault without admitting legal liability.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0769",
+    "prompt": "Compose a nuanced apology email based on the user feedback survey that acknowledges fault without admitting legal liability.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0161",
+    "prompt": "What is the ticket number in the Q3 sales report?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0040",
+    "prompt": "Reformat this customer email into a bulleted list.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0731",
+    "prompt": "Analyze the bug report for internal inconsistencies, then draft a revised version that resolves them.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0771",
+    "prompt": "Compose a nuanced apology email based on the bug report that acknowledges fault without admitting legal liability.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0224",
+    "prompt": "Extract the shipping address from this product review.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0613",
+    "prompt": "Write a short story inspired by the themes in the marketing copy.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0754",
+    "prompt": "Given our shipping policy, evaluate whether the tone is appropriate for the audience and explain your judgment, considering at least two alternative interpretations.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0824",
+    "prompt": "Write a creative analogy that explains this product review to a five-year-old, then explain why that analogy works pedagogically.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0508",
+    "prompt": "Summarize this job posting and flag whether it requires urgent follow-up.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0343",
+    "prompt": "Categorize the customer support transcript into one of: billing, technical, account, general.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0823",
+    "prompt": "Write a creative analogy that explains the customer support transcript to a five-year-old, then explain why that analogy works pedagogically.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0592",
+    "prompt": "Analyze this contract clause and explain the trade-offs between two possible responses, then recommend one.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0577",
+    "prompt": "Given the release notes, extract the structured fields: issue, sentiment, priority, next_step.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0729",
+    "prompt": "Analyze the user feedback survey for internal inconsistencies, then draft a revised version that resolves them.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0273",
+    "prompt": "Format the marketing copy as a CSV with two columns: field, value.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0618",
+    "prompt": "Write a short story inspired by the themes in our privacy policy.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0067",
+    "prompt": "Convert the API changelog to uppercase.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0090",
+    "prompt": "Pull out all the dates mentioned in our refund policy.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0565",
+    "prompt": "Given the meeting notes, extract the structured fields: issue, sentiment, priority, next_step.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0255",
+    "prompt": "What is the invoice number in the incident report?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0436",
+    "prompt": "Classify the sentiment of this resume and give a one-line justification.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0513",
+    "prompt": "Summarize the marketing copy and flag whether it requires urgent follow-up.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0168",
+    "prompt": "What is the ticket number in this job posting?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0595",
+    "prompt": "Analyze the incident report and explain the trade-offs between two possible responses, then recommend one.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0131",
+    "prompt": "Extract all product names mentioned in the bug report.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0605",
+    "prompt": "Write a short story inspired by the themes in the meeting notes.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0490",
+    "prompt": "Given our refund policy, tag it with all applicable categories from a fixed list of 5 tags.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0155",
+    "prompt": "Rewrite the incident report in title case.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0105",
+    "prompt": "Given the meeting notes, what is the customer's name?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0449",
+    "prompt": "Summarize the user feedback survey for a non-technical audience in under 100 words.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0029",
+    "prompt": "Reformat the user feedback survey into a bulleted list.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0761",
+    "prompt": "Compose a nuanced apology email based on the Q3 sales report that acknowledges fault without admitting legal liability.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0203",
+    "prompt": "Given the customer support transcript, answer: what date was it sent?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0590",
+    "prompt": "Analyze our refund policy and explain the trade-offs between two possible responses, then recommend one.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0024",
+    "prompt": "Reformat this product review into a bulleted list.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0158",
+    "prompt": "Rewrite our privacy policy in title case.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0610",
+    "prompt": "Write a short story inspired by the themes in our refund policy.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0270",
+    "prompt": "Format our refund policy as a CSV with two columns: field, value.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0609",
+    "prompt": "Write a short story inspired by the themes in the user feedback survey.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0304",
+    "prompt": "Summarize this product review in 2-3 sentences.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0395",
+    "prompt": "Given the incident report, identify the main complaint and the requested resolution.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0533",
+    "prompt": "Classify the marketing copy by department: sales, support, engineering, or legal.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0146",
+    "prompt": "Rewrite our pricing page in title case.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0057",
+    "prompt": "What is the total amount mentioned in the release notes?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0538",
+    "prompt": "Classify our privacy policy by department: sales, support, engineering, or legal.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0177",
+    "prompt": "What is the ticket number in the release notes?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0479",
+    "prompt": "Break down the churn analysis into its component sections and summarize each in one sentence.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0263",
+    "prompt": "Format the customer support transcript as a CSV with two columns: field, value.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0417",
+    "prompt": "Provide a structured summary of the release notes with fields: summary, category, urgency.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0485",
+    "prompt": "Given the meeting notes, tag it with all applicable categories from a fixed list of 5 tags.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0559",
+    "prompt": "Provide a one-paragraph executive summary of the churn analysis.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0603",
+    "prompt": "Write a short story inspired by the themes in the customer support transcript.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0411",
+    "prompt": "Provide a structured summary of the bug report with fields: summary, category, urgency.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0311",
+    "prompt": "Summarize the bug report in 2-3 sentences.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0249",
+    "prompt": "What is the invoice number in the user feedback survey?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0614",
+    "prompt": "Write a short story inspired by the themes in our shipping policy.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0339",
+    "prompt": "Classify the churn analysis as positive, negative, or neutral in tone.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0567",
+    "prompt": "Given the API changelog, extract the structured fields: issue, sentiment, priority, next_step.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0825",
+    "prompt": "Write a creative analogy that explains the meeting notes to a five-year-old, then explain why that analogy works pedagogically.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0042",
+    "prompt": "What is the total amount mentioned in our onboarding email?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0616",
+    "prompt": "Write a short story inspired by the themes in this resume.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0667",
+    "prompt": "Brainstorm five creative marketing angles based on the API changelog.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0714",
+    "prompt": "Given our shipping policy, imagine you are the customer \u2014 write a response you'd want to receive, and explain why it addresses the emotional subtext, not just the literal request.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0387",
+    "prompt": "Given the API changelog, identify the main complaint and the requested resolution.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0429",
+    "prompt": "Classify the sentiment of the user feedback survey and give a one-line justification.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0489",
+    "prompt": "Given the user feedback survey, tag it with all applicable categories from a fixed list of 5 tags.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0499",
+    "prompt": "Given the churn analysis, tag it with all applicable categories from a fixed list of 5 tags.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0044",
+    "prompt": "What is the total amount mentioned in this product review?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0306",
+    "prompt": "Summarize our pricing page in 2-3 sentences.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0291",
+    "prompt": "Given the bug report, what price is quoted?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0645",
+    "prompt": "Compare the meeting notes against industry best practices and critique where it falls short.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0167",
+    "prompt": "What is the ticket number in the API changelog?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0826",
+    "prompt": "Write a creative analogy that explains our pricing page to a five-year-old, then explain why that analogy works pedagogically.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0752",
+    "prompt": "Given this contract clause, evaluate whether the tone is appropriate for the audience and explain your judgment, considering at least two alternative interpretations.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0190",
+    "prompt": "List the email addresses found in our refund policy, nothing else.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0787",
+    "prompt": "First summarize the API changelog, then critique the summary for bias, then produce an improved, balanced version.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0789",
+    "prompt": "First summarize the user feedback survey, then critique the summary for bias, then produce an improved, balanced version.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0817",
+    "prompt": "Given the release notes, weigh the pros and cons of escalating versus de-escalating the situation, and justify a recommendation given ambiguous information.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0215",
+    "prompt": "Given the incident report, answer: what date was it sent?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0193",
+    "prompt": "List the email addresses found in the marketing copy, nothing else.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0557",
+    "prompt": "Provide a one-paragraph executive summary of the release notes.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0581",
+    "prompt": "Analyze the Q3 sales report and explain the trade-offs between two possible responses, then recommend one.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0383",
+    "prompt": "Given the customer support transcript, identify the main complaint and the requested resolution.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0672",
+    "prompt": "Brainstorm five creative marketing angles based on this contract clause.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0587",
+    "prompt": "Analyze the API changelog and explain the trade-offs between two possible responses, then recommend one.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0830",
+    "prompt": "Write a creative analogy that explains our refund policy to a five-year-old, then explain why that analogy works pedagogically.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0836",
+    "prompt": "Write a creative analogy that explains this resume to a five-year-old, then explain why that analogy works pedagogically.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0073",
+    "prompt": "Convert the marketing copy to uppercase.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0036",
+    "prompt": "Reformat this resume into a bulleted list.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0828",
+    "prompt": "Write a creative analogy that explains this job posting to a five-year-old, then explain why that analogy works pedagogically.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0461",
+    "prompt": "Break down the Q3 sales report into its component sections and summarize each in one sentence.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0290",
+    "prompt": "Given our refund policy, what price is quoted?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0074",
+    "prompt": "Convert our shipping policy to uppercase.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0446",
+    "prompt": "Summarize our pricing page for a non-technical audience in under 100 words.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0628",
+    "prompt": "Given this job posting, first identify the underlying root cause, then propose three possible fixes, and finally recommend the best one with reasoning.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0004",
+    "prompt": "Extract the email address and phone number from this product review.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0668",
+    "prompt": "Brainstorm five creative marketing angles based on this job posting.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0174",
+    "prompt": "What is the ticket number in our shipping policy?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0839",
+    "prompt": "Write a creative analogy that explains the churn analysis to a five-year-old, then explain why that analogy works pedagogically.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0478",
+    "prompt": "Break down our privacy policy into its component sections and summarize each in one sentence.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0360",
+    "prompt": "Categorize this customer email into one of: billing, technical, account, general.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0140",
+    "prompt": "Extract all product names mentioned in this customer email.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0772",
+    "prompt": "Compose a nuanced apology email based on this contract clause that acknowledges fault without admitting legal liability.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0681",
+    "prompt": "Evaluate the Q3 sales report for potential legal risk and explain your reasoning step by step.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0137",
+    "prompt": "Extract all product names mentioned in the release notes.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0356",
+    "prompt": "Categorize this resume into one of: billing, technical, account, general.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0638",
+    "prompt": "Given our privacy policy, first identify the underlying root cause, then propose three possible fixes, and finally recommend the best one with reasoning.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0574",
+    "prompt": "Given our shipping policy, extract the structured fields: issue, sentiment, priority, next_step.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0727",
+    "prompt": "Analyze the API changelog for internal inconsistencies, then draft a revised version that resolves them.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0014",
+    "prompt": "Extract the email address and phone number from our shipping policy.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0286",
+    "prompt": "Given our pricing page, what price is quoted?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0552",
+    "prompt": "Provide a one-paragraph executive summary of this contract clause.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0346",
+    "prompt": "Categorize our pricing page into one of: billing, technical, account, general.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0315",
+    "prompt": "Summarize the incident report in 2-3 sentences.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0319",
+    "prompt": "Summarize the churn analysis in 2-3 sentences.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0420",
+    "prompt": "Provide a structured summary of this customer email with fields: summary, category, urgency.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0393",
+    "prompt": "Given the marketing copy, identify the main complaint and the requested resolution.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0288",
+    "prompt": "Given this job posting, what price is quoted?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0660",
+    "prompt": "Compare this customer email against industry best practices and critique where it falls short.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0220",
+    "prompt": "Given this customer email, answer: what date was it sent?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0414",
+    "prompt": "Provide a structured summary of our shipping policy with fields: summary, category, urgency.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0116",
+    "prompt": "Given this resume, what is the customer's name?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0732",
+    "prompt": "Analyze this contract clause for internal inconsistencies, then draft a revised version that resolves them.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0143",
+    "prompt": "Rewrite the customer support transcript in title case.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0546",
+    "prompt": "Provide a one-paragraph executive summary of our pricing page.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0059",
+    "prompt": "What is the total amount mentioned in the churn analysis?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0189",
+    "prompt": "List the email addresses found in the user feedback survey, nothing else.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0285",
+    "prompt": "Given the meeting notes, what price is quoted?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0433",
+    "prompt": "Classify the sentiment of the marketing copy and give a one-line justification.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0704",
+    "prompt": "Given this product review, imagine you are the customer \u2014 write a response you'd want to receive, and explain why it addresses the emotional subtext, not just the literal request.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0056",
+    "prompt": "What is the total amount mentioned in this resume?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0434",
+    "prompt": "Classify the sentiment of our shipping policy and give a one-line justification.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0115",
+    "prompt": "Given the incident report, what is the customer's name?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0782",
+    "prompt": "First summarize our onboarding email, then critique the summary for bias, then produce an improved, balanced version.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0674",
+    "prompt": "Brainstorm five creative marketing angles based on our shipping policy.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0080",
+    "prompt": "Convert this customer email to uppercase.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0109",
+    "prompt": "Given the user feedback survey, what is the customer's name?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0260",
+    "prompt": "What is the invoice number in this customer email?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0296",
+    "prompt": "Given this resume, what price is quoted?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0737",
+    "prompt": "Analyze the release notes for internal inconsistencies, then draft a revised version that resolves them.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0181",
+    "prompt": "List the email addresses found in the Q3 sales report, nothing else.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0160",
+    "prompt": "Rewrite this customer email in title case.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0308",
+    "prompt": "Summarize this job posting in 2-3 sentences.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0148",
+    "prompt": "Rewrite this job posting in title case.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0496",
+    "prompt": "Given this resume, tag it with all applicable categories from a fixed list of 5 tags.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0746",
+    "prompt": "Given our pricing page, evaluate whether the tone is appropriate for the audience and explain your judgment, considering at least two alternative interpretations.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0370",
+    "prompt": "Summarize the key points of our refund policy as a bulleted list.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0469",
+    "prompt": "Break down the user feedback survey into its component sections and summarize each in one sentence.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0814",
+    "prompt": "Given our shipping policy, weigh the pros and cons of escalating versus de-escalating the situation, and justify a recommendation given ambiguous information.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0217",
+    "prompt": "Given the release notes, answer: what date was it sent?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0385",
+    "prompt": "Given the meeting notes, identify the main complaint and the requested resolution.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0482",
+    "prompt": "Given our onboarding email, tag it with all applicable categories from a fixed list of 5 tags.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0341",
+    "prompt": "Categorize the Q3 sales report into one of: billing, technical, account, general.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0448",
+    "prompt": "Summarize this job posting for a non-technical audience in under 100 words.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0182",
+    "prompt": "List the email addresses found in our onboarding email, nothing else.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0606",
+    "prompt": "Write a short story inspired by the themes in our pricing page.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0561",
+    "prompt": "Given the Q3 sales report, extract the structured fields: issue, sentiment, priority, next_step.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0344",
+    "prompt": "Categorize this product review into one of: billing, technical, account, general.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0338",
+    "prompt": "Classify our privacy policy as positive, negative, or neutral in tone.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0062",
+    "prompt": "Convert our onboarding email to uppercase.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0806",
+    "prompt": "Given our pricing page, weigh the pros and cons of escalating versus de-escalating the situation, and justify a recommendation given ambiguous information.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0382",
+    "prompt": "Given our onboarding email, identify the main complaint and the requested resolution.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0099",
+    "prompt": "Pull out all the dates mentioned in the churn analysis.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0443",
+    "prompt": "Summarize the customer support transcript for a non-technical audience in under 100 words.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0096",
+    "prompt": "Pull out all the dates mentioned in this resume.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0088",
+    "prompt": "Pull out all the dates mentioned in this job posting.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0615",
+    "prompt": "Write a short story inspired by the themes in the incident report.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0069",
+    "prompt": "Convert the user feedback survey to uppercase.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0486",
+    "prompt": "Given our pricing page, tag it with all applicable categories from a fixed list of 5 tags.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0157",
+    "prompt": "Rewrite the release notes in title case.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0798",
+    "prompt": "First summarize our privacy policy, then critique the summary for bias, then produce an improved, balanced version.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0773",
+    "prompt": "Compose a nuanced apology email based on the marketing copy that acknowledges fault without admitting legal liability.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0528",
+    "prompt": "Classify this job posting by department: sales, support, engineering, or legal.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0438",
+    "prompt": "Classify the sentiment of our privacy policy and give a one-line justification.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0321",
+    "prompt": "Classify the Q3 sales report as positive, negative, or neutral in tone.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0098",
+    "prompt": "Pull out all the dates mentioned in our privacy policy.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0705",
+    "prompt": "Given the meeting notes, imagine you are the customer \u2014 write a response you'd want to receive, and explain why it addresses the emotional subtext, not just the literal request.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0409",
+    "prompt": "Provide a structured summary of the user feedback survey with fields: summary, category, urgency.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0543",
+    "prompt": "Provide a one-paragraph executive summary of the customer support transcript.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0348",
+    "prompt": "Categorize this job posting into one of: billing, technical, account, general.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0424",
+    "prompt": "Classify the sentiment of this product review and give a one-line justification.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0234",
+    "prompt": "Extract the shipping address from our shipping policy.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0569",
+    "prompt": "Given the user feedback survey, extract the structured fields: issue, sentiment, priority, next_step.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0541",
+    "prompt": "Provide a one-paragraph executive summary of the Q3 sales report.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0221",
+    "prompt": "Extract the shipping address from the Q3 sales report.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0833",
+    "prompt": "Write a creative analogy that explains the marketing copy to a five-year-old, then explain why that analogy works pedagogically.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0663",
+    "prompt": "Brainstorm five creative marketing angles based on the customer support transcript.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0441",
+    "prompt": "Summarize the Q3 sales report for a non-technical audience in under 100 words.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0518",
+    "prompt": "Summarize our privacy policy and flag whether it requires urgent follow-up.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0719",
+    "prompt": "Given the churn analysis, imagine you are the customer \u2014 write a response you'd want to receive, and explain why it addresses the emotional subtext, not just the literal request.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0302",
+    "prompt": "Summarize our onboarding email in 2-3 sentences.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0791",
+    "prompt": "First summarize the bug report, then critique the summary for bias, then produce an improved, balanced version.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0673",
+    "prompt": "Brainstorm five creative marketing angles based on the marketing copy.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0802",
+    "prompt": "Given our onboarding email, weigh the pros and cons of escalating versus de-escalating the situation, and justify a recommendation given ambiguous information.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0739",
+    "prompt": "Analyze the churn analysis for internal inconsistencies, then draft a revised version that resolves them.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0607",
+    "prompt": "Write a short story inspired by the themes in the API changelog.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0068",
+    "prompt": "Convert this job posting to uppercase.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0780",
+    "prompt": "Compose a nuanced apology email based on this customer email that acknowledges fault without admitting legal liability.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0330",
+    "prompt": "Classify our refund policy as positive, negative, or neutral in tone.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0835",
+    "prompt": "Write a creative analogy that explains the incident report to a five-year-old, then explain why that analogy works pedagogically.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0816",
+    "prompt": "Given this resume, weigh the pros and cons of escalating versus de-escalating the situation, and justify a recommendation given ambiguous information.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0629",
+    "prompt": "Given the user feedback survey, first identify the underlying root cause, then propose three possible fixes, and finally recommend the best one with reasoning.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0503",
+    "prompt": "Summarize the customer support transcript and flag whether it requires urgent follow-up.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0670",
+    "prompt": "Brainstorm five creative marketing angles based on our refund policy.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0437",
+    "prompt": "Classify the sentiment of the release notes and give a one-line justification.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0412",
+    "prompt": "Provide a structured summary of this contract clause with fields: summary, category, urgency.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0491",
+    "prompt": "Given the bug report, tag it with all applicable categories from a fixed list of 5 tags.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0734",
+    "prompt": "Analyze our shipping policy for internal inconsistencies, then draft a revised version that resolves them.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0032",
+    "prompt": "Reformat this contract clause into a bulleted list.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0470",
+    "prompt": "Break down our refund policy into its component sections and summarize each in one sentence.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0309",
+    "prompt": "Summarize the user feedback survey in 2-3 sentences.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0534",
+    "prompt": "Classify our shipping policy by department: sales, support, engineering, or legal.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0045",
+    "prompt": "What is the total amount mentioned in the meeting notes?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0716",
+    "prompt": "Given this resume, imagine you are the customer \u2014 write a response you'd want to receive, and explain why it addresses the emotional subtext, not just the literal request.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0516",
+    "prompt": "Summarize this resume and flag whether it requires urgent follow-up.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0463",
+    "prompt": "Break down the customer support transcript into its component sections and summarize each in one sentence.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0112",
+    "prompt": "Given this contract clause, what is the customer's name?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0526",
+    "prompt": "Classify our pricing page by department: sales, support, engineering, or legal.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0371",
+    "prompt": "Summarize the key points of the bug report as a bulleted list.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0460",
+    "prompt": "Summarize this customer email for a non-technical audience in under 100 words.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0488",
+    "prompt": "Given this job posting, tag it with all applicable categories from a fixed list of 5 tags.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0066",
+    "prompt": "Convert our pricing page to uppercase.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0117",
+    "prompt": "Given the release notes, what is the customer's name?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0539",
+    "prompt": "Classify the churn analysis by department: sales, support, engineering, or legal.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0432",
+    "prompt": "Classify the sentiment of this contract clause and give a one-line justification.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0130",
+    "prompt": "Extract all product names mentioned in our refund policy.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0054",
+    "prompt": "What is the total amount mentioned in our shipping policy?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0272",
+    "prompt": "Format this contract clause as a CSV with two columns: field, value.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0591",
+    "prompt": "Analyze the bug report and explain the trade-offs between two possible responses, then recommend one.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0017",
+    "prompt": "Extract the email address and phone number from the release notes.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0332",
+    "prompt": "Classify this contract clause as positive, negative, or neutral in tone.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0244",
+    "prompt": "What is the invoice number in this product review?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0367",
+    "prompt": "Summarize the key points of the API changelog as a bulleted list.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0016",
+    "prompt": "Extract the email address and phone number from this resume.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0709",
+    "prompt": "Given the user feedback survey, imagine you are the customer \u2014 write a response you'd want to receive, and explain why it addresses the emotional subtext, not just the literal request.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0027",
+    "prompt": "Reformat the API changelog into a bulleted list.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0113",
+    "prompt": "Given the marketing copy, what is the customer's name?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0179",
+    "prompt": "What is the ticket number in the churn analysis?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0724",
+    "prompt": "Analyze this product review for internal inconsistencies, then draft a revised version that resolves them.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0829",
+    "prompt": "Write a creative analogy that explains the user feedback survey to a five-year-old, then explain why that analogy works pedagogically.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0134",
+    "prompt": "Extract all product names mentioned in our shipping policy.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0149",
+    "prompt": "Rewrite the user feedback survey in title case.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0284",
+    "prompt": "Given this product review, what price is quoted?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0003",
+    "prompt": "Extract the email address and phone number from the customer support transcript.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0152",
+    "prompt": "Rewrite this contract clause in title case.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0834",
+    "prompt": "Write a creative analogy that explains our shipping policy to a five-year-old, then explain why that analogy works pedagogically.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0239",
+    "prompt": "Extract the shipping address from the churn analysis.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0222",
+    "prompt": "Extract the shipping address from our onboarding email.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0601",
+    "prompt": "Write a short story inspired by the themes in the Q3 sales report.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0213",
+    "prompt": "Given the marketing copy, answer: what date was it sent?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0568",
+    "prompt": "Given this job posting, extract the structured fields: issue, sentiment, priority, next_step.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0822",
+    "prompt": "Write a creative analogy that explains our onboarding email to a five-year-old, then explain why that analogy works pedagogically.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0211",
+    "prompt": "Given the bug report, answer: what date was it sent?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0579",
+    "prompt": "Given the churn analysis, extract the structured fields: issue, sentiment, priority, next_step.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0129",
+    "prompt": "Extract all product names mentioned in the user feedback survey.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0250",
+    "prompt": "What is the invoice number in our refund policy?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0342",
+    "prompt": "Categorize our onboarding email into one of: billing, technical, account, general.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0052",
+    "prompt": "What is the total amount mentioned in this contract clause?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0022",
+    "prompt": "Reformat our onboarding email into a bulleted list.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0612",
+    "prompt": "Write a short story inspired by the themes in this contract clause.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0218",
+    "prompt": "Given our privacy policy, answer: what date was it sent?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0094",
+    "prompt": "Pull out all the dates mentioned in our shipping policy.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0677",
+    "prompt": "Brainstorm five creative marketing angles based on the release notes.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0126",
+    "prompt": "Extract all product names mentioned in our pricing page.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0726",
+    "prompt": "Analyze our pricing page for internal inconsistencies, then draft a revised version that resolves them.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0283",
+    "prompt": "Given the customer support transcript, what price is quoted?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0837",
+    "prompt": "Write a creative analogy that explains the release notes to a five-year-old, then explain why that analogy works pedagogically.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0063",
+    "prompt": "Convert the customer support transcript to uppercase.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0747",
+    "prompt": "Given the API changelog, evaluate whether the tone is appropriate for the audience and explain your judgment, considering at least two alternative interpretations.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0558",
+    "prompt": "Provide a one-paragraph executive summary of our privacy policy.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0377",
+    "prompt": "Summarize the key points of the release notes as a bulleted list.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0637",
+    "prompt": "Given the release notes, first identify the underlying root cause, then propose three possible fixes, and finally recommend the best one with reasoning.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0372",
+    "prompt": "Summarize the key points of this contract clause as a bulleted list.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0242",
+    "prompt": "What is the invoice number in our onboarding email?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0456",
+    "prompt": "Summarize this resume for a non-technical audience in under 100 words.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0808",
+    "prompt": "Given this job posting, weigh the pros and cons of escalating versus de-escalating the situation, and justify a recommendation given ambiguous information.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0223",
+    "prompt": "Extract the shipping address from the customer support transcript.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0744",
+    "prompt": "Given this product review, evaluate whether the tone is appropriate for the audience and explain your judgment, considering at least two alternative interpretations.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0034",
+    "prompt": "Reformat our shipping policy into a bulleted list.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0287",
+    "prompt": "Given the API changelog, what price is quoted?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0418",
+    "prompt": "Provide a structured summary of our privacy policy with fields: summary, category, urgency.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0631",
+    "prompt": "Given the bug report, first identify the underlying root cause, then propose three possible fixes, and finally recommend the best one with reasoning.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0502",
+    "prompt": "Summarize our onboarding email and flag whether it requires urgent follow-up.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0102",
+    "prompt": "Given our onboarding email, what is the customer's name?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0425",
+    "prompt": "Classify the sentiment of the meeting notes and give a one-line justification.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0159",
+    "prompt": "Rewrite the churn analysis in title case.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0762",
+    "prompt": "Compose a nuanced apology email based on our onboarding email that acknowledges fault without admitting legal liability.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0430",
+    "prompt": "Classify the sentiment of our refund policy and give a one-line justification.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0554",
+    "prompt": "Provide a one-paragraph executive summary of our shipping policy.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0380",
+    "prompt": "Summarize the key points of this customer email as a bulleted list.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0465",
+    "prompt": "Break down the meeting notes into its component sections and summarize each in one sentence.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0398",
+    "prompt": "Given our privacy policy, identify the main complaint and the requested resolution.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0139",
+    "prompt": "Extract all product names mentioned in the churn analysis.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0551",
+    "prompt": "Provide a one-paragraph executive summary of the bug report.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0821",
+    "prompt": "Write a creative analogy that explains the Q3 sales report to a five-year-old, then explain why that analogy works pedagogically.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0718",
+    "prompt": "Given our privacy policy, imagine you are the customer \u2014 write a response you'd want to receive, and explain why it addresses the emotional subtext, not just the literal request.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0119",
+    "prompt": "Given the churn analysis, what is the customer's name?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0505",
+    "prompt": "Summarize the meeting notes and flag whether it requires urgent follow-up.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0312",
+    "prompt": "Summarize this contract clause in 2-3 sentences.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0039",
+    "prompt": "Reformat the churn analysis into a bulleted list.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0047",
+    "prompt": "What is the total amount mentioned in the API changelog?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0144",
+    "prompt": "Rewrite this product review in title case.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0120",
+    "prompt": "Given this customer email, what is the customer's name?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0419",
+    "prompt": "Provide a structured summary of the churn analysis with fields: summary, category, urgency.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0755",
+    "prompt": "Given the incident report, evaluate whether the tone is appropriate for the audience and explain your judgment, considering at least two alternative interpretations.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0476",
+    "prompt": "Break down this resume into its component sections and summarize each in one sentence.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0651",
+    "prompt": "Compare the bug report against industry best practices and critique where it falls short.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0065",
+    "prompt": "Convert the meeting notes to uppercase.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0227",
+    "prompt": "Extract the shipping address from the API changelog.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0786",
+    "prompt": "First summarize our pricing page, then critique the summary for bias, then produce an improved, balanced version.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0336",
+    "prompt": "Classify this resume as positive, negative, or neutral in tone.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0575",
+    "prompt": "Given the incident report, extract the structured fields: issue, sentiment, priority, next_step.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0784",
+    "prompt": "First summarize this product review, then critique the summary for bias, then produce an improved, balanced version.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0026",
+    "prompt": "Reformat our pricing page into a bulleted list.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0483",
+    "prompt": "Given the customer support transcript, tag it with all applicable categories from a fixed list of 5 tags.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0240",
+    "prompt": "Extract the shipping address from this customer email.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0111",
+    "prompt": "Given the bug report, what is the customer's name?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0381",
+    "prompt": "Given the Q3 sales report, identify the main complaint and the requested resolution.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0776",
+    "prompt": "Compose a nuanced apology email based on this resume that acknowledges fault without admitting legal liability.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0749",
+    "prompt": "Given the user feedback survey, evaluate whether the tone is appropriate for the audience and explain your judgment, considering at least two alternative interpretations.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0599",
+    "prompt": "Analyze the churn analysis and explain the trade-offs between two possible responses, then recommend one.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0269",
+    "prompt": "Format the user feedback survey as a CSV with two columns: field, value.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0378",
+    "prompt": "Summarize the key points of our privacy policy as a bulleted list.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0466",
+    "prompt": "Break down our pricing page into its component sections and summarize each in one sentence.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0127",
+    "prompt": "Extract all product names mentioned in the API changelog.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0550",
+    "prompt": "Provide a one-paragraph executive summary of our refund policy.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0271",
+    "prompt": "Format the bug report as a CSV with two columns: field, value.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0015",
+    "prompt": "Extract the email address and phone number from the incident report.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0405",
+    "prompt": "Provide a structured summary of the meeting notes with fields: summary, category, urgency.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0708",
+    "prompt": "Given this job posting, imagine you are the customer \u2014 write a response you'd want to receive, and explain why it addresses the emotional subtext, not just the literal request.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0783",
+    "prompt": "First summarize the customer support transcript, then critique the summary for bias, then produce an improved, balanced version.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0571",
+    "prompt": "Given the bug report, extract the structured fields: issue, sentiment, priority, next_step.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0407",
+    "prompt": "Provide a structured summary of the API changelog with fields: summary, category, urgency.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0232",
+    "prompt": "Extract the shipping address from this contract clause.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0145",
+    "prompt": "Rewrite the meeting notes in title case.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0078",
+    "prompt": "Convert our privacy policy to uppercase.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0480",
+    "prompt": "Break down this customer email into its component sections and summarize each in one sentence.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0118",
+    "prompt": "Given our privacy policy, what is the customer's name?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0840",
+    "prompt": "Write a creative analogy that explains this customer email to a five-year-old, then explain why that analogy works pedagogically.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0758",
+    "prompt": "Given our privacy policy, evaluate whether the tone is appropriate for the audience and explain your judgment, considering at least two alternative interpretations.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0494",
+    "prompt": "Given our shipping policy, tag it with all applicable categories from a fixed list of 5 tags.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0264",
+    "prompt": "Format this product review as a CSV with two columns: field, value.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0169",
+    "prompt": "What is the ticket number in the user feedback survey?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0280",
+    "prompt": "Format this customer email as a CSV with two columns: field, value.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0514",
+    "prompt": "Summarize our shipping policy and flag whether it requires urgent follow-up.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0794",
+    "prompt": "First summarize our shipping policy, then critique the summary for bias, then produce an improved, balanced version.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0375",
+    "prompt": "Summarize the key points of the incident report as a bulleted list.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0553",
+    "prompt": "Provide a one-paragraph executive summary of the marketing copy.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0136",
+    "prompt": "Extract all product names mentioned in this resume.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0206",
+    "prompt": "Given our pricing page, answer: what date was it sent?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0788",
+    "prompt": "First summarize this job posting, then critique the summary for bias, then produce an improved, balanced version.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0426",
+    "prompt": "Classify the sentiment of our pricing page and give a one-line justification.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0335",
+    "prompt": "Classify the incident report as positive, negative, or neutral in tone.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0743",
+    "prompt": "Given the customer support transcript, evaluate whether the tone is appropriate for the audience and explain your judgment, considering at least two alternative interpretations.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0815",
+    "prompt": "Given the incident report, weigh the pros and cons of escalating versus de-escalating the situation, and justify a recommendation given ambiguous information.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0135",
+    "prompt": "Extract all product names mentioned in the incident report.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0374",
+    "prompt": "Summarize the key points of our shipping policy as a bulleted list.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0594",
+    "prompt": "Analyze our shipping policy and explain the trade-offs between two possible responses, then recommend one.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0035",
+    "prompt": "Reformat the incident report into a bulleted list.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0452",
+    "prompt": "Summarize this contract clause for a non-technical audience in under 100 words.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0317",
+    "prompt": "Summarize the release notes in 2-3 sentences.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0041",
+    "prompt": "What is the total amount mentioned in the Q3 sales report?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0662",
+    "prompt": "Brainstorm five creative marketing angles based on our onboarding email.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0643",
+    "prompt": "Compare the customer support transcript against industry best practices and critique where it falls short.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0100",
+    "prompt": "Pull out all the dates mentioned in this customer email.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0644",
+    "prompt": "Compare this product review against industry best practices and critique where it falls short.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0141",
+    "prompt": "Rewrite the Q3 sales report in title case.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0698",
+    "prompt": "Evaluate our privacy policy for potential legal risk and explain your reasoning step by step.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0676",
+    "prompt": "Brainstorm five creative marketing angles based on this resume.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0695",
+    "prompt": "Evaluate the incident report for potential legal risk and explain your reasoning step by step.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0757",
+    "prompt": "Given the release notes, evaluate whether the tone is appropriate for the audience and explain your judgment, considering at least two alternative interpretations.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0636",
+    "prompt": "Given this resume, first identify the underlying root cause, then propose three possible fixes, and finally recommend the best one with reasoning.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0195",
+    "prompt": "List the email addresses found in the incident report, nothing else.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0652",
+    "prompt": "Compare this contract clause against industry best practices and critique where it falls short.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0225",
+    "prompt": "Extract the shipping address from the meeting notes.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0361",
+    "prompt": "Summarize the key points of the Q3 sales report as a bulleted list.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0622",
+    "prompt": "Given our onboarding email, first identify the underlying root cause, then propose three possible fixes, and finally recommend the best one with reasoning.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0236",
+    "prompt": "Extract the shipping address from this resume.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0294",
+    "prompt": "Given our shipping policy, what price is quoted?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0509",
+    "prompt": "Summarize the user feedback survey and flag whether it requires urgent follow-up.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0621",
+    "prompt": "Given the Q3 sales report, first identify the underlying root cause, then propose three possible fixes, and finally recommend the best one with reasoning.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0051",
+    "prompt": "What is the total amount mentioned in the bug report?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0703",
+    "prompt": "Given the customer support transcript, imagine you are the customer \u2014 write a response you'd want to receive, and explain why it addresses the emotional subtext, not just the literal request.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0792",
+    "prompt": "First summarize this contract clause, then critique the summary for bias, then produce an improved, balanced version.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0009",
+    "prompt": "Extract the email address and phone number from the user feedback survey.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0282",
+    "prompt": "Given our onboarding email, what price is quoted?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0406",
+    "prompt": "Provide a structured summary of our pricing page with fields: summary, category, urgency.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0675",
+    "prompt": "Brainstorm five creative marketing angles based on the incident report.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0023",
+    "prompt": "Reformat the customer support transcript into a bulleted list.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0745",
+    "prompt": "Given the meeting notes, evaluate whether the tone is appropriate for the audience and explain your judgment, considering at least two alternative interpretations.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0717",
+    "prompt": "Given the release notes, imagine you are the customer \u2014 write a response you'd want to receive, and explain why it addresses the emotional subtext, not just the literal request.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0303",
+    "prompt": "Summarize the customer support transcript in 2-3 sentences.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0589",
+    "prompt": "Analyze the user feedback survey and explain the trade-offs between two possible responses, then recommend one.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0799",
+    "prompt": "First summarize the churn analysis, then critique the summary for bias, then produce an improved, balanced version.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0586",
+    "prompt": "Analyze our pricing page and explain the trade-offs between two possible responses, then recommend one.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0391",
+    "prompt": "Given the bug report, identify the main complaint and the requested resolution.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0243",
+    "prompt": "What is the invoice number in the customer support transcript?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0110",
+    "prompt": "Given our refund policy, what is the customer's name?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0495",
+    "prompt": "Given the incident report, tag it with all applicable categories from a fixed list of 5 tags.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0394",
+    "prompt": "Given our shipping policy, identify the main complaint and the requested resolution.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0204",
+    "prompt": "Given this product review, answer: what date was it sent?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0310",
+    "prompt": "Summarize our refund policy in 2-3 sentences.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0468",
+    "prompt": "Break down this job posting into its component sections and summarize each in one sentence.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0257",
+    "prompt": "What is the invoice number in the release notes?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0707",
+    "prompt": "Given the API changelog, imagine you are the customer \u2014 write a response you'd want to receive, and explain why it addresses the emotional subtext, not just the literal request.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0435",
+    "prompt": "Classify the sentiment of the incident report and give a one-line justification.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0655",
+    "prompt": "Compare the incident report against industry best practices and critique where it falls short.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0805",
+    "prompt": "Given the meeting notes, weigh the pros and cons of escalating versus de-escalating the situation, and justify a recommendation given ambiguous information.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0602",
+    "prompt": "Write a short story inspired by the themes in our onboarding email.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0354",
+    "prompt": "Categorize our shipping policy into one of: billing, technical, account, general.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0453",
+    "prompt": "Summarize the marketing copy for a non-technical audience in under 100 words.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0076",
+    "prompt": "Convert this resume to uppercase.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0162",
+    "prompt": "What is the ticket number in our onboarding email?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0560",
+    "prompt": "Provide a one-paragraph executive summary of this customer email.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0694",
+    "prompt": "Evaluate our shipping policy for potential legal risk and explain your reasoning step by step.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0818",
+    "prompt": "Given our privacy policy, weigh the pros and cons of escalating versus de-escalating the situation, and justify a recommendation given ambiguous information.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0477",
+    "prompt": "Break down the release notes into its component sections and summarize each in one sentence.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0010",
+    "prompt": "Extract the email address and phone number from our refund policy.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0683",
+    "prompt": "Evaluate the customer support transcript for potential legal risk and explain your reasoning step by step.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0262",
+    "prompt": "Format our onboarding email as a CSV with two columns: field, value.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0471",
+    "prompt": "Break down the bug report into its component sections and summarize each in one sentence.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0261",
+    "prompt": "Format the Q3 sales report as a CSV with two columns: field, value.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0654",
+    "prompt": "Compare our shipping policy against industry best practices and critique where it falls short.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0473",
+    "prompt": "Break down the marketing copy into its component sections and summarize each in one sentence.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0238",
+    "prompt": "Extract the shipping address from our privacy policy.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0147",
+    "prompt": "Rewrite the API changelog in title case.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0598",
+    "prompt": "Analyze our privacy policy and explain the trade-offs between two possible responses, then recommend one.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0510",
+    "prompt": "Summarize our refund policy and flag whether it requires urgent follow-up.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0247",
+    "prompt": "What is the invoice number in the API changelog?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0700",
+    "prompt": "Evaluate this customer email for potential legal risk and explain your reasoning step by step.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0635",
+    "prompt": "Given the incident report, first identify the underlying root cause, then propose three possible fixes, and finally recommend the best one with reasoning.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0392",
+    "prompt": "Given this contract clause, identify the main complaint and the requested resolution.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0625",
+    "prompt": "Given the meeting notes, first identify the underlying root cause, then propose three possible fixes, and finally recommend the best one with reasoning.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0081",
+    "prompt": "Pull out all the dates mentioned in the Q3 sales report.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0180",
+    "prompt": "What is the ticket number in this customer email?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0175",
+    "prompt": "What is the ticket number in the incident report?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0185",
+    "prompt": "List the email addresses found in the meeting notes, nothing else.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0699",
+    "prompt": "Evaluate the churn analysis for potential legal risk and explain your reasoning step by step.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0580",
+    "prompt": "Given this customer email, extract the structured fields: issue, sentiment, priority, next_step.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0422",
+    "prompt": "Classify the sentiment of our onboarding email and give a one-line justification.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0544",
+    "prompt": "Provide a one-paragraph executive summary of this product review.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0251",
+    "prompt": "What is the invoice number in the bug report?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0150",
+    "prompt": "Rewrite our refund policy in title case.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0442",
+    "prompt": "Summarize our onboarding email for a non-technical audience in under 100 words.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0384",
+    "prompt": "Given this product review, identify the main complaint and the requested resolution.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0368",
+    "prompt": "Summarize the key points of this job posting as a bulleted list.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0301",
+    "prompt": "Summarize the Q3 sales report in 2-3 sentences.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0058",
+    "prompt": "What is the total amount mentioned in our privacy policy?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0333",
+    "prompt": "Classify the marketing copy as positive, negative, or neutral in tone.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0048",
+    "prompt": "What is the total amount mentioned in this job posting?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0030",
+    "prompt": "Reformat our refund policy into a bulleted list.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0307",
+    "prompt": "Summarize the API changelog in 2-3 sentences.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0711",
+    "prompt": "Given the bug report, imagine you are the customer \u2014 write a response you'd want to receive, and explain why it addresses the emotional subtext, not just the literal request.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0171",
+    "prompt": "What is the ticket number in the bug report?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0455",
+    "prompt": "Summarize the incident report for a non-technical audience in under 100 words.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0103",
+    "prompt": "Given the customer support transcript, what is the customer's name?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0721",
+    "prompt": "Analyze the Q3 sales report for internal inconsistencies, then draft a revised version that resolves them.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0649",
+    "prompt": "Compare the user feedback survey against industry best practices and critique where it falls short.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0779",
+    "prompt": "Compose a nuanced apology email based on the churn analysis that acknowledges fault without admitting legal liability.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0101",
+    "prompt": "Given the Q3 sales report, what is the customer's name?",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0445",
+    "prompt": "Summarize the meeting notes for a non-technical audience in under 100 words.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0093",
+    "prompt": "Pull out all the dates mentioned in the marketing copy.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0765",
+    "prompt": "Compose a nuanced apology email based on the meeting notes that acknowledges fault without admitting legal liability.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0233",
+    "prompt": "Extract the shipping address from the marketing copy.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0295",
+    "prompt": "Given the incident report, what price is quoted?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0701",
+    "prompt": "Given the Q3 sales report, imagine you are the customer \u2014 write a response you'd want to receive, and explain why it addresses the emotional subtext, not just the literal request.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0647",
+    "prompt": "Compare the API changelog against industry best practices and critique where it falls short.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0241",
+    "prompt": "What is the invoice number in the Q3 sales report?",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0071",
+    "prompt": "Convert the bug report to uppercase.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0633",
+    "prompt": "Given the marketing copy, first identify the underlying root cause, then propose three possible fixes, and finally recommend the best one with reasoning.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0037",
+    "prompt": "Reformat the release notes into a bulleted list.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0555",
+    "prompt": "Provide a one-paragraph executive summary of the incident report.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0500",
+    "prompt": "Given this customer email, tag it with all applicable categories from a fixed list of 5 tags.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0778",
+    "prompt": "Compose a nuanced apology email based on our privacy policy that acknowledges fault without admitting legal liability.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0736",
+    "prompt": "Analyze this resume for internal inconsistencies, then draft a revised version that resolves them.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0642",
+    "prompt": "Compare our onboarding email against industry best practices and critique where it falls short.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0325",
+    "prompt": "Classify the meeting notes as positive, negative, or neutral in tone.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0390",
+    "prompt": "Given our refund policy, identify the main complaint and the requested resolution.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0547",
+    "prompt": "Provide a one-paragraph executive summary of the API changelog.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0691",
+    "prompt": "Evaluate the bug report for potential legal risk and explain your reasoning step by step.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0337",
+    "prompt": "Classify the release notes as positive, negative, or neutral in tone.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0083",
+    "prompt": "Pull out all the dates mentioned in the customer support transcript.",
+    "context": null,
+    "complexity_tier": "tier_1_simple"
+  },
+  {
+    "id": "ex-0666",
+    "prompt": "Brainstorm five creative marketing angles based on our pricing page.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0408",
+    "prompt": "Provide a structured summary of this job posting with fields: summary, category, urgency.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  },
+  {
+    "id": "ex-0710",
+    "prompt": "Given our refund policy, imagine you are the customer \u2014 write a response you'd want to receive, and explain why it addresses the emotional subtext, not just the literal request.",
+    "context": "Attached document contents...",
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0639",
+    "prompt": "Given the churn analysis, first identify the underlying root cause, then propose three possible fixes, and finally recommend the best one with reasoning.",
+    "context": null,
+    "complexity_tier": "tier_3_complex"
+  },
+  {
+    "id": "ex-0347",
+    "prompt": "Categorize the API changelog into one of: billing, technical, account, general.",
+    "context": null,
+    "complexity_tier": "tier_2_moderate"
+  }
+]

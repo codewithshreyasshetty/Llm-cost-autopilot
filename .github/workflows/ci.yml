@@ -1,0 +1,42 @@
+name: Cost Autopilot CI
+
+on:
+  pull_request:
+    paths:
+      - "src/**"
+      - "data/**"
+      - "routing_config.yaml"
+  push:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run unit tests (no API keys required)
+        run: pytest tests/ -v
+
+      - name: Train classifier and check accuracy floor
+        run: |
+          python -m src.train_classifier | tee train_output.txt
+          python -c "
+          import re, sys
+          with open('train_output.txt') as f:
+              text = f.read()
+          m = re.search(r'Held-out accuracy: ([\d.]+)', text)
+          acc = float(m.group(1))
+          print(f'Held-out accuracy: {acc:.3f}')
+          sys.exit(0 if acc >= 0.80 else 1)
+          "
+
+      - name: Simulated load smoke test
+        run: python -m src.simulate_load --n 50

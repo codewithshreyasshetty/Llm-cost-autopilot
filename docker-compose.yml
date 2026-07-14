@@ -1,0 +1,59 @@
+version: "3.9"
+
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+      - OLLAMA_BASE_URL=http://ollama:11434
+      - VERIFICATION_ENABLED=${VERIFICATION_ENABLED:-true}
+      - VERIFICATION_SAMPLE_RATE=${VERIFICATION_SAMPLE_RATE:-1.0}
+    volumes:
+      - ./autopilot.db:/app/autopilot.db
+      - ./data:/app/data
+      - ./models:/app/models
+      - ./routing_config.yaml:/app/routing_config.yaml
+    depends_on:
+      - ollama
+
+  dashboard:
+    build: .
+    command: ["streamlit", "run", "dashboard/streamlit_app.py", "--server.address=0.0.0.0", "--server.port=8501"]
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./autopilot.db:/app/autopilot.db
+    depends_on:
+      - api
+
+  # Background worker: periodically folds accumulated routing failures into
+  # the training dataset and retrains the classifier — the weekly flywheel
+  # from the spec, run here as a simple sleep-loop rather than a real cron
+  # daemon so it needs zero extra infra.
+  retrain-worker:
+    build: .
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - >
+        while true; do
+          python -m src.feedback && python -m src.train_classifier;
+          sleep 604800;
+        done
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+
+  # Local model provider for tier-1 (simple) requests. Pull a model into it
+  # with: docker compose exec ollama ollama pull llama3:8b
+  ollama:
+    image: ollama/ollama:latest
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama-data:/root/.ollama
+
+volumes:
+  ollama-data:

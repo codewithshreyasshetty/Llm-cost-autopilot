@@ -1,0 +1,15 @@
+# Tier -> model registry key. Swap models here without touching code or
+# redeploying the classifier. Keys must match entries in src/model_registry.py.
+tier_to_model:
+  tier_1_simple: llama3-8b-local
+  tier_2_moderate: gpt-4o-mini
+  tier_3_complex: gpt-4o
+
+# Model used by the async verifier as "ground truth" quality reference.
+verifier_model_id: gpt-4o
+
+# If the verifier's LLM-as-judge agreement score (1-5) falls below this,
+# the request is logged as a routing failure and (if enabled) escalated.
+escalation_quality_threshold: 3.5
+
+escalation_enabled: true
